@@ -32,7 +32,7 @@
 #include "inc/Reflectance_Sensor.h"
 
 // Initialize constant PWM duty cycle values for the motors
-#define PWM_NOMINAL 2500
+#define PWM_NOMINAL 4000
 
 // Slower duty cycles for the inside wheel when steering back to the line
 #define PWM_SLOW    1500
